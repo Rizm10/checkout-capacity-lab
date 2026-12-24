@@ -1,0 +1,189 @@
+{
+  "holdout": {
+    "fixed3": {
+      "days": 500,
+      "customers": 150712,
+      "mean_late_pct": 47.006494281258455,
+      "pooled_late_pct": 47.51910929454854,
+      "daily_target_met": 4,
+      "mean_wait": 7.642655488580646,
+      "mean_extra_min": 0.0,
+      "mean_utilization": 82.83320244203998
+    },
+    "adaptive": {
+      "days": 500,
+      "customers": 150712,
+      "mean_late_pct": 2.550517361335157,
+      "pooled_late_pct": 2.6182387600191093,
+      "daily_target_met": 416,
+      "mean_wait": 1.1232915090332674,
+      "mean_extra_min": 99.88673888782901,
+      "mean_utilization": 72.96604525699924
+    },
+    "fixed5": {
+      "days": 500,
+      "customers": 150712,
+      "mean_late_pct": 0.4918042982884933,
+      "pooled_late_pct": 0.5148893253357397,
+      "daily_target_met": 486,
+      "mean_wait": 0.31540507177328825,
+      "mean_extra_min": 483.99499971044435,
+      "mean_utilization": 49.8905918320044
+    }
+  },
+  "stress": {
+    "90": {
+      "fixed3": {
+        "days": 200,
+        "customers": 54985,
+        "mean_late_pct": 13.935757931904277,
+        "pooled_late_pct": 14.147494771301265,
+        "daily_target_met": 63,
+        "mean_wait": 2.0284416001024765,
+        "mean_extra_min": 0.0,
+        "mean_utilization": 75.6565214707258
+      },
+      "adaptive": {
+        "days": 200,
+        "customers": 54985,
+        "mean_late_pct": 0.3506389096392829,
+        "pooled_late_pct": 0.35100481949622625,
+        "daily_target_met": 199,
+        "mean_wait": 0.7771463465746492,
+        "mean_extra_min": 61.45403995437165,
+        "mean_utilization": 69.8258535984754
+      },
+      "fixed5": {
+        "days": 200,
+        "customers": 54985,
+        "mean_late_pct": 0.0,
+        "pooled_late_pct": 0.0,
+        "daily_target_met": 200,
+        "mean_wait": 0.08145900992849885,
+        "mean_extra_min": 483.8271450411011,
+        "mean_utilization": 45.53369502726077
+      }
+    },
+    "120": {
+      "fixed3": {
+        "days": 200,
+        "customers": 60980,
+        "mean_late_pct": 49.22900968887577,
+        "pooled_late_pct": 49.5687110528042,
+        "daily_target_met": 0,
+        "mean_wait": 7.94198859861711,
+        "mean_extra_min": 0.0,
+        "mean_utilization": 83.66381769459491
+      },
+      "adaptive": {
+        "days": 200,
+        "customers": 60980,
+        "mean_late_pct": 2.104270191704855,
+        "pooled_late_pct": 2.1367661528369957,
+        "daily_target_met": 170,
+        "mean_wait": 1.1200408887033402,
+        "mean_extra_min": 102.10430767675315,
+        "mean_utilization": 73.55560326210266
+      },
+      "fixed5": {
+        "days": 200,
+        "customers": 60980,
+        "mean_late_pct": 0.30282496627305067,
+        "pooled_late_pct": 0.3082978025582158,
+        "daily_target_met": 198,
+        "mean_wait": 0.30026972290347587,
+        "mean_extra_min": 484.0608544494469,
+        "mean_utilization": 50.447247757607315
+      }
+    },
+    "150": {
+      "fixed3": {
+        "days": 200,
+        "customers": 66891,
+        "mean_late_pct": 71.44383581239194,
+        "pooled_late_pct": 71.67032934176495,
+        "daily_target_met": 0,
+        "mean_wait": 18.313149831764466,
+        "mean_extra_min": 0.0,
+        "mean_utilization": 89.75206727139579
+      },
+      "adaptive": {
+        "days": 200,
+        "customers": 66891,
+        "mean_late_pct": 16.184236487732626,
+        "pooled_late_pct": 16.405794501502445,
+        "daily_target_met": 57,
+        "mean_wait": 2.3390534361695936,
+        "mean_extra_min": 139.06729417146423,
+        "mean_utilization": 77.3997912929793
+      },
+      "fixed5": {
+        "days": 200,
+        "customers": 66891,
+        "mean_late_pct": 8.563484590478902,
+        "pooled_late_pct": 8.732116428219044,
+        "daily_target_met": 109,
+        "mean_wait": 1.3031536294074377,
+        "mean_extra_min": 483.77240281191933,
+        "mean_utilization": 55.44197099728442
+      }
+    },
+    "180": {
+      "fixed3": {
+        "days": 200,
+        "customers": 72935,
+        "mean_late_pct": 79.05646220406875,
+        "pooled_late_pct": 79.0909714129019,
+        "daily_target_met": 0,
+        "mean_wait": 30.059538427523663,
+        "mean_extra_min": 0.0,
+        "mean_utilization": 91.66433227261035
+      },
+      "adaptive": {
+        "days": 200,
+        "customers": 72935,
+        "mean_late_pct": 42.015611330885115,
+        "pooled_late_pct": 42.16357030232399,
+        "daily_target_met": 1,
+        "mean_wait": 5.389820643005837,
+        "mean_extra_min": 179.31784690231396,
+        "mean_utilization": 80.70082135343091
+      },
+      "fixed5": {
+        "days": 200,
+        "customers": 72935,
+        "mean_late_pct": 33.765363844798706,
+        "pooled_late_pct": 33.938438335504216,
+        "daily_target_met": 9,
+        "mean_wait": 4.067925486819996,
+        "mean_extra_min": 483.36324793012705,
+        "mean_utilization": 60.50331633561966
+      }
+    }
+  },
+  "assumptions": {
+    "base_tills": 3,
+    "maximum_tills": 5,
+    "setup_minutes": 2,
+    "hold_minutes": 15,
+    "queue_trigger": 6,
+    "wait_trigger_minutes": 5,
+    "service_mean_minutes": 2,
+    "rates_per_hour": [
+      60,
+      120,
+      60,
+      60
+    ],
+    "seed_ranges": {
+      "holdout": [
+        1000,
+        1499
+      ],
+      "stress": [
+        2000,
+        2199
+      ]
+    }
+  }
+}

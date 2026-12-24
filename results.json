@@ -1,0 +1,35 @@
+{
+  "fixed3": {
+    "customers": 297.54,
+    "over5": 44.158,
+    "average": 6.861,
+    "p95": 19.306,
+    "maxq": 32.86,
+    "staff_minutes": 728.019,
+    "extra_minutes": 0.0,
+    "utilization": 81.272,
+    "end": 242.673
+  },
+  "adaptive": {
+    "customers": 297.54,
+    "over5": 1.76,
+    "average": 1.041,
+    "p95": 3.835,
+    "maxq": 11.79,
+    "staff_minutes": 822.529,
+    "extra_minutes": 95.414,
+    "utilization": 71.909,
+    "end": 242.372
+  },
+  "fixed5": {
+    "customers": 297.54,
+    "over5": 0.506,
+    "average": 0.275,
+    "p95": 1.719,
+    "maxq": 7.345,
+    "staff_minutes": 1209.391,
+    "extra_minutes": 483.756,
+    "utilization": 48.93,
+    "end": 241.878
+  }
+}
